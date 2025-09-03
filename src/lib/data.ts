@@ -1,0 +1,68 @@
+import type { Product } from './types';
+
+export const products: Product[] = [
+  {
+    id: 'prod_001',
+    name: 'Celestial Watch',
+    description: 'A watch that mirrors the night sky, with a dial that charts the constellations. Crafted with sapphire crystal and a leather strap.',
+    price: 450.00,
+    image: 'https://picsum.photos/seed/watch/600/600',
+    category: 'Accessories',
+  },
+  {
+    id: 'prod_002',
+    name: 'Artisan Leather Journal',
+    description: 'Hand-bound leather journal with 200 unlined pages. Perfect for capturing thoughts, dreams, and sketches.',
+    price: 75.00,
+    image: 'https://picsum.photos/seed/journal/600/600',
+    category: 'Stationery',
+  },
+  {
+    id: 'prod_003',
+    name: 'Geometric Terrarium',
+    description: 'A modern, handcrafted glass terrarium, perfect for succulents and small plants. A living piece of art for your home.',
+    price: 120.00,
+    image: 'https://picsum.photos/seed/terrarium/600/600',
+    category: 'Home Decor',
+  },
+  {
+    id: 'prod_004',
+    name: 'Gravity-defying Fountain Pen',
+    description: 'A sleek, minimalist fountain pen that uses magnetic forces to appear as if its floating. A true conversation starter.',
+    price: 250.00,
+    image: 'https://picsum.photos/seed/pen/600/600',
+    category: 'Stationery',
+  },
+  {
+    id: 'prod_005',
+    name: 'Silk Nebula Scarf',
+    description: 'A luxurious 100% silk scarf printed with a high-resolution image of a distant nebula. Ethereal and elegant.',
+    price: 150.00,
+    image: 'https://picsum.photos/seed/scarf/600/600',
+    category: 'Fashion',
+  },
+  {
+    id: 'prod_006',
+    name: 'Kinetic Sand Desktop Sculpture',
+    description: 'A mesmerizing desktop toy where a metal ball carves intricate patterns in a bed of fine sand. Promotes mindfulness and focus.',
+    price: 180.00,
+    image: 'https://picsum.photos/seed/sand/600/600',
+    category: 'Home Decor',
+  },
+  {
+    id: 'prod_007',
+    name: 'Aetheria Signature Perfume',
+    description: 'A unisex fragrance with notes of dark woods, amber, and a hint of stardust. Mysterious and captivating.',
+    price: 220.00,
+    image: 'https://picsum.photos/seed/perfume/600/600',
+    category: 'Beauty',
+  },
+  {
+    id: 'prod_008',
+    name: 'Lunar Phase Earrings',
+    description: 'Delicate silver earrings depicting the phases of the moon. A subtle nod to the cosmos for everyday wear.',
+    price: 95.00,
+    image: 'https://picsum.photos/seed/earrings/600/600',
+    category: 'Accessories',
+  },
+];
